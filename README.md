@@ -207,6 +207,7 @@ Image vulnerability scanners, SBOM generators, and digest pinning tools. Commerc
 - [Grype](https://github.com/anchore/grype) - A vulnerability scanner for container images, filesystems and SBOMs.
 - [oscap-docker](https://github.com/OpenSCAP/openscap) - OpenSCAP provides oscap-docker tool which is used to scan Docker containers and images.
 - [pindock](https://github.com/deadnews/pindock) - Pin and update Docker image digests in Dockerfiles and compose files.
+- [security-scanner-toolbox](https://github.com/fabiocicerchia/security-scanner-toolbox) - trivy + grype + syft + cosign, pinned and multi-arch, in one CI image.
 - [Syft](https://github.com/anchore/syft) - CLI tool and library for generating a Software Bill of Materials (SBOM) from container images and filesystems.
 - [Trivy](https://github.com/aquasecurity/trivy) - Aqua Security's open source simple and comprehensive vulnerability scanner for containers (suitable for CI).
 
