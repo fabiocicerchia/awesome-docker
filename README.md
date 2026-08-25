@@ -315,6 +315,7 @@ Container-aware reverse proxies, ingress, and TLS-terminating front-ends with au
 - [quobyte](https://www.quobyte.com/) - :yen: Fully fault-tolerant distributed file system with a docker volume driver.
 - [resq](https://github.com/mashb1t/resq) - Restic-powered Docker backups for volumes, databases, and .env files, with or without stopping containers. Works with local, SSH, or any S3 compatible storage.
 - [REX-Ray](https://github.com/rexray/rexray) provides a vendor agnostic storage orchestration engine. The primary design goal is to provide persistent storage for Docker, Kubernetes, and Mesos.
+- [s3-backup-sidecar](https://github.com/fabiocicerchia/s3-backup-sidecar) - restic backup sidecar with built-in cron, 100% env-driven, to S3-compatible storage.
 
 ## Observability
 
