@@ -519,6 +519,7 @@ Tools and applications that are either installed inside containers or designed t
 - [docker-gen](https://github.com/jwilder/docker-gen) - Generate files from docker container meta-data.
 - [dockerize](https://github.com/powerman/dockerize) - Utility to simplify running applications in docker containers.
 - [GoSu](https://github.com/tianon/gosu) - Run this specific application as this specific user and get out of the pipeline (entrypoint script tool).
+- [init-toolkit](https://github.com/fabiocicerchia/init-toolkit) - Minimal composable container init: signal propagation, zombie reaping, env templating, health gating.
 - [is-docker](https://github.com/sindresorhus/is-docker) - Check if the process is running inside a Docker container.
 - [microcheck](https://github.com/tarampampam/microcheck) - Lightweight health check utilities for Docker containers (75 KB instead of 9.3 MB for httpcheck versus cURL) in pure C - http(s), port checks, and parallel execution are included.
 - [Ofelia](https://github.com/mcuadros/ofelia/) - Ofelia is a modern and low footprint job scheduler for docker environments, built on Go. Ofelia aims to be a replacement for the old fashioned cron. Supports configuration from container labels and/or configuration files.
